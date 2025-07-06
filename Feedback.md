@@ -4,7 +4,7 @@
 3. How the course is given. I enjoyed the course because you had some lecture but also a lot of practical things to do. The teachers were always ready to answer questions we had and it was cool that each teacher could lecture us once. 
 
 # 3 things I would like to see change
-1. 
+1. Maybe a bit more practical exercice
 2. 
 3. 
 
